@@ -169,7 +169,7 @@ Empowering force for our global community! 🌎
 <p align="center">
   <img src="https://github.com/Syf-Almjd/Syf-Almjd/blob/files/github-contribution-grid-snake.svg" alt="snake"></center>
 </p>
-<p align="center"> <a href="https://www.buymeacoffee.com/saifalmajdalmassri"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/saifalmajdalmassri" /></a></p><br><be>
+<p align="center"> <a href="https://github.com/sponsors/Syf-Almjd"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://github.com/sponsors/Syf-Almjd" /></a></p><br><be>
 
 
 
