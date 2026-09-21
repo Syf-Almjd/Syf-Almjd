@@ -118,10 +118,6 @@ My unwavering belief in the power of continuous learning drives me to stay at th
 
 With a background as a seasoned software engineer, I possess the versatility to navigate diverse platforms and excel in both written and verbal communication. My precision-oriented approach enables me to demystify intricate software challenges into easily digestible concepts.
 
-<div align="center">
- <br>
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=syf-almjd&show_icons=true&theme=highcontrast&hide_border=true&locale=en&layout=compact" alt="syf-almjd"/></img>  </p>
 
 
 <!-- 
