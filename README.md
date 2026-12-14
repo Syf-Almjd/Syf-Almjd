@@ -42,6 +42,8 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**Ravel**](https://github.com/Syf-Almjd/Ravel) | Zero-trust security gateway for LLM agents: a 7-stage guardrail pipeline with prompt-injection defense and RBAC | Python, FastAPI, Nuxt, Ollama |
+| [**fde-agent-kit**](https://github.com/Syf-Almjd/fde-agent-kit) | Field kit for agent work: evals, record/replay, failure rehearsal | Python |
+| [**webhook-relay**](https://github.com/Syf-Almjd/webhook-relay) | SSRF-safe, signed, retried webhook delivery | Java, Spring Boot, Postgres |
 | [**agentic-clean-coded**](https://github.com/Syf-Almjd/agentic-clean-coded) | Monorepo template where people and AI agents ship together: parallel subagents, blind evaluator, risk-labelled PRs | TypeScript, Fastify, Next.js, Flutter, Terraform, Helm |
 | [**MarkDownify**](https://github.com/Syf-Almjd/MarkDownify) | In-browser PDF, Word, Excel, PowerPoint and EPUB to Markdown converter. Nothing is uploaded | Nuxt 4, TypeScript, PWA |
 | [**cli-doc2md-mcp**](https://github.com/Syf-Almjd/cli-doc2md-mcp) | MCP server that lets Claude read local documents as compact Markdown | Node.js, MCP |
