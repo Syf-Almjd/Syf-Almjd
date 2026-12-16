@@ -36,6 +36,44 @@
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=syf-almjd&show_icons=true&theme=highcontrast&hide_border=true&locale=en" alt="syf-almjd"/></img><img src="https://github-readme-stats.vercel.app/api/top-langs?username=syf-almjd&show_icons=true&theme=highcontrast&hide_border=true&locale=en&layout=compact" alt="syf-almjd"/></img>  </p>
 
  -->
+<div align="center">
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue/Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</div>
+
+
+## About
+
+- **Now:** building LLM security tooling ([Ravel](https://github.com/Syf-Almjd/Ravel)) and agent-friendly engineering workflows ([agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded)).
+- **Focus:** mobile and web apps with clean architecture, application security, and AI-assisted development.
+- **Credentials:** AspireX Harvard Alumni, Computer Science (Cybersecurity) professional.
+- **Leadership:** recently tech lead for a team of developers.
+- **Ask me about:** Flutter/Dart, TypeScript, Java, data structures and algorithms, app security.
+- **Reach me:** [syfalmjd11@gmail.com](mailto:syfalmjd11@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saif-almajd/) · [Portfolio](https://saifalmajd.web.app)
+
+
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=syf-almjd&theme=dark&border_radius=20&card_width=1000)](https://git.io/streak-stats)
+
+## 🌱 Continuous Learning
+
+My unwavering belief in the power of continuous learning drives me to stay at the forefront of the latest advancements in the field.
+
+## 🤝 Collaboration
+
+I am seeking a collaboration (preferably open-source) in the domain of security. If you share my enthusiasm for creating groundbreaking solutions, please don't hesitate to reach out to me at [syfalmjd11@gmail.com](mailto:syfalmjd11@gmail.com).
+
 
 <h2 align="center">Featured projects</h2>
 
@@ -52,26 +90,37 @@
 | [**flutter_clean_coded**](https://github.com/Syf-Almjd/flutter_clean_coded) | Feature-first Clean Architecture starter for Flutter teams | Dart, BLoC, GetIt, Dio |
 | [**TaskForce_HRMS**](https://github.com/Syf-Almjd/TaskForce_HRMS) | HR mobile app with photo and GPS attendance, e-leave, announcements | Flutter, Firebase |
 
-## Tech I work with
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue/Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## About
+<h3 align="center">Connect with Me:</h3>
+<p align="center">
+<a href="https://dev.to/saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/saifalmajd" height="30" width="40" /></a>
+<a href="https://twitter.com/hsaifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hsaifalmajd" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/saif-almajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saif-almajd" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/19370215" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="19370215" height="30" width="40" /></a>
+<a href="https://instagram.com/saif_almajd/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saif_almajd/" height="30" width="40" /></a>
+<a href="https://dribbble.com/saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="saifalmajd" height="30" width="40" /></a>
+<a href="https://hashnode.com/@saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@saifalmajd" height="30" width="40" /></a>
+<a href="https://auth.geeksforgeeks.org/user/syfalm4h6f" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="syfalm4h6f" height="30" width="40" /></a>
+<a href="/https://github.com/syf-almjd.atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://github.com/syf-almjd.atom" height="30" width="40" /></a>
+</p>
 
-- **Now:** building LLM security tooling ([Ravel](https://github.com/Syf-Almjd/Ravel)) and agent-friendly engineering workflows ([agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded)).
-- **Focus:** mobile and web apps with clean architecture, application security, and AI-assisted development.
-- **Credentials:** AspireX Harvard Alumni, Computer Science (Cybersecurity) professional.
-- **Leadership:** recently tech lead for a team of developers.
-- **Ask me about:** Flutter/Dart, TypeScript, Java, data structures and algorithms, app security.
-- **Reach me:** [syfalmjd11@gmail.com](mailto:syfalmjd11@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saif-almajd/) · [Portfolio](https://saifalmajd.web.app)
+
+<h3 align="center">Support:</h3>
+
+<!-- 
+
+<div align="center">
+
+[![Buy Me A Coffee](https://user-images.githubusercontent.com/26390946/161375563-69c634fd-89d2-45ac-addd-931b03996b34.png)](https://www.buymeacoffee.com/saifalmajdalmassri)
+  &nbsp;
+[![Ko-fi](https://user-images.githubusercontent.com/26390946/161375565-e7d64410-bbcf-4a28-896b-7514e106478e.png)](https://ko-fi.com/saifalmajdalmassri)
+
+</div>
+-->
+<p align="center">
+
+<p align="center">
+  <img src="https://github.com/Syf-Almjd/Syf-Almjd/blob/files/github-contribution-grid-snake.svg" alt="snake"></center>
+</p>
+<p align="center"> <a href="https://github.com/sponsors/Syf-Almjd"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://github.com/sponsors/Syf-Almjd" /></a></p><br><be>
