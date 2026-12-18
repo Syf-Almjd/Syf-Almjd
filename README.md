@@ -60,7 +60,7 @@
 - **Credentials:** AspireX Harvard Alumni, Computer Science (Cybersecurity) professional.
 - **Leadership:** recently tech lead for a team of developers.
 - **Ask me about:** Flutter/Dart, TypeScript, Java, data structures and algorithms, app security.
-- **Reach me:** [syfalmjd11@gmail.com](mailto:syfalmjd11@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saif-almajd/) · [Portfolio](https://saifalmajd.web.app)
+- **Reach me:** [its.saifalmajd@gmail.com](mailto:its.saifalmajd@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saif-almajd/) · [Portfolio](https://saifalmajd.web.app)
 
 
 
@@ -72,7 +72,7 @@ My unwavering belief in the power of continuous learning drives me to stay at th
 
 ## 🤝 Collaboration
 
-I am seeking a collaboration (preferably open-source) in the domain of security. If you share my enthusiasm for creating groundbreaking solutions, please don't hesitate to reach out to me at [syfalmjd11@gmail.com](mailto:syfalmjd11@gmail.com).
+I am seeking a collaboration (preferably open-source) in the domain of security. If you share my enthusiasm for creating groundbreaking solutions, please don't hesitate to reach out to me at [its.saifalmajd@gmail.com](mailto:its.saifalmajd@gmail.com).
 
 
 <h2 align="center">Featured projects</h2>
